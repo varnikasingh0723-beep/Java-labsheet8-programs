@@ -1,2 +1,3 @@
-# Java-labsheet8-programs
-BCA Lab Sheet 8 – Practical Assignment
+Java Lab Sheet 8
+
+This folder contains Java practical programs for Lab Sheet 8.
